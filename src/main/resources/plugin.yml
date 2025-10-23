@@ -1,0 +1,10 @@
+name: Map
+version: '${project.version}'
+main: com.zabzabdoda.map.Map
+api-version: '1.21'
+commands:
+  shrek:
+    description: "Set a map to show Shrek frames or a GIF animation"
+    usage: "/<command> <frame_number|gif>"
+    permission: map.shrek
+    permission-message: "You do not have permission to use this command!"
